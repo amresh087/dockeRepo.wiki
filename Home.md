@@ -95,4 +95,7 @@ docker run -p 8080:8080 --name hello-server  --link mysql-standalone -d hello-se
 
 
 
+# How can check docker log
+
+docker logs hello-server
 
