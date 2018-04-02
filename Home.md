@@ -1,4 +1,17 @@
-### 1. docker version 
+# Create image in docker filename **Dockerfile**
+
+FROM openjdk:8
+
+ADD target/hello-server.jar hello-server.jar
+
+EXPOSE 8080
+
+ENTRYPOINT ["java", "-jar", "hello-server.jar"]
+
+
+
+
+### 1. Docker version 
 
 docker -v
 
@@ -16,7 +29,7 @@ docker images ls
 
 ### 5. Now run the application 
 
-### 6. create account dockerhub then login
+### 6. Create account dockerhub then login
 
 docker login
 
@@ -28,7 +41,7 @@ Password:******
 
 docker tag image username/repository:tag
 
-for example
+For example
 
 docker tag com.paypal.hwsip/dcgetcntrbservice amresh087/amreshjavaproject:latest
 
@@ -44,7 +57,7 @@ docker push amresh087/amreshjavaproject:latest
 
 docker run -p 4000:80 username/repository:tag
 
-for example
+For example
 
 docker run -p 8080:8080 amresh087/amreshjavaproject:latest 
 
