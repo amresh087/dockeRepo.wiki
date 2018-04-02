@@ -79,12 +79,19 @@ docker images
 docker run --name mysql-standalone -e MYSQL_ROOT_PASSWORD=password -e MYSQL_DATABASE=test -e MYSQL_USER=me -e MYSQL_PASSWORD=password
 
 
+where mysql-standalone is mysql instance
+
+
+
 # Now show container
 
 docker container ls
 
 
 # Now link myproject image and Mysql image
+
+
+docker run -p 8080:8080 --name hello-server  --link mysql-standalone -d hello-server
 
 
 
