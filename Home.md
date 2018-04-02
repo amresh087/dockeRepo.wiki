@@ -62,3 +62,30 @@ For example
 docker run -p 8080:8080 amresh087/amreshjavaproject:latest 
 
 
+
+
+
+# Pull mysql image from dockerhub
+
+docker pull mysql
+
+### Then check docker image
+
+docker images
+
+### Now run mysql on docker 
+
+
+docker run --name mysql-standalone -e MYSQL_ROOT_PASSWORD=password -e MYSQL_DATABASE=test -e MYSQL_USER=me -e MYSQL_PASSWORD=password
+
+
+# Now show container
+
+docker container ls
+
+
+# Now link myproject image and Mysql image
+
+
+
+
