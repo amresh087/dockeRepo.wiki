@@ -184,7 +184,7 @@ db2 : [
 
     'jdbc.pass'  : 'db2inst1-pwd',
 
-    'jdbc.url'   : 'jdbc:db2://127.0.0.1:50000/hibern8'
+    'jdbc.url'   : 'jdbc:db2://127.0.0.1:50000/T1HASBRD'
 ]
 
 ***
