@@ -99,3 +99,28 @@ docker run -p 8080:8080 --name hello-server  --link mysql-standalone -d hello-se
 
 docker logs hello-server
 
+
+
+
+
+
+
+# ==================================
+# run db2 in docker
+# ==================================
+
+
+docker run --name db2 -p 50000:50000 -e  DB2INST1_USER=me -e  DB2INST1_PASSWORD=password -e LICENSE=accept ibmcom/db2express-c:latest bash
+
+
+su - me
+
+Password: password
+
+
+
+
+
+
+
+
