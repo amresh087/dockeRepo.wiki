@@ -170,3 +170,15 @@ where ibmcom/db2express-c is image name
 
 
 ***
+
+Jdbc connection with db2 in docker images
+
+db2 : [
+    'db.dialect' : 'org.hibernate.dialect.DB2Dialect',
+    'jdbc.driver': 'com.ibm.db2.jcc.DB2Driver',
+    'jdbc.user'  : 'db2inst1',
+    'jdbc.pass'  : 'db2inst1-pwd',
+    'jdbc.url'   : 'jdbc:db2://127.0.0.1:50000/hibern8'
+]
+
+***
