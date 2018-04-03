@@ -132,12 +132,18 @@ docker logs hello-server
 # run db2 in docker
 
 
-docker run --name db2 -p 50000:50000 -e  DB2INST1_USER=me -e  DB2INST1_PASSWORD=password -e LICENSE=accept ibmcom/db2express-c:latest bash
+docker run -it -p 50000:50000 -e DB2INST1_PASSWORD=db2inst1-pwd -e LICENSE=accept ibmcom/db2express-c:latest bash
 
+su - db2inst1
 
-su - me
+db2start
 
-Password: password
+Create sample schema(database) 
+
+db2sampl
+You can create another database using db2 create db <dbname> command.
+
+`db2 create db T1HASBRD`
 
 ***
 
