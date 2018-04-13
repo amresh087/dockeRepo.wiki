@@ -1,0 +1,1 @@
+ docker container exec -it 7bb0e38fa04a bash
